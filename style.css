@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #d1d7dd;
+}
+
+header{
+    background-color: rgb(0, 0, 134);
+    width:100%;
+    padding: 25px;
+    color: #fff;
+}
+ 
+.listas{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 35px;
+}
+ 
+.lista1 h1, .lista2 h1{
+    margin-bottom: 14px;
+    color: rgb(0, 0, 134);
+    font-size: 20px;
+}
+ 
+.lista1 h3, .lista2 h3{
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+ 
+.lista1 p, .lista2 p{
+    color: #000000;
+}
+ 
+#containerProfessores, #containerAlunos {
+    background-color: #ffffff;
+    border-radius: 10px;
+    width: 500px;
+    padding: 20px;
+}
+
+.email, .disciplina {
+    margin-bottom: 10px;
+}
